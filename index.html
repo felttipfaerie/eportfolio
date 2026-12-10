@@ -1,231 +1,121 @@
-<!DOCTYPE HTML>
-<!--
-	Forty by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
-	<head>
-		<title>Rose Barfield</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-	</head>
-	<body class="is-preload">
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Rose Barfield’s University of Essex Online artificial intelligence coursework and interactive experiments.">
+  <title>Rose Barfield | AI ePortfolio</title>
+  <link rel="stylesheet" href="assets/css/portfolio.css">
+</head>
+<body class="portfolio">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-shell">
+    <nav class="site-nav" aria-label="Portfolio">
+      <a class="site-brand" href="index.html" aria-current="page">Rose Barfield</a>
+      <a href="#one">Modules</a>
+      <a href="module4.html#labs">Interactive labs</a>
+    </nav>
+  </header>
 
-		<!-- Wrapper -->
-			<div id="wrapper">
+  <main class="site-shell" id="main">
+    <header class="page-intro home-intro">
+      <p class="eyebrow">University of Essex Online</p>
+      <h1>Artificial Intelligence<br class="home-break"> ePortfolio</h1>
+      <p class="intro-description">My coursework, notes and practical experiments from the PG Cert in Artificial Intelligence.</p>
+    </header>
 
-				<!-- Header -->
-					<header id="header" class="alt">
-						<a href="index.html" class="logo"><strong>Home</strong></a>
-						<nav>
-							<a href="#menu">Menu</a>
-						</nav>
-					</header>
+    <section class="module-list" id="one" aria-labelledby="modules-title">
+      <h2 class="section-title" id="modules-title">Modules</h2>
 
-				<!-- Menu -->
-					<nav id="menu">
-						<ul class="links">
-							<li><a href="index.html">Home</a></li>
-							<!-- don't need this at the moment
-							<li><a href="landing.html">Landing</a></li>
-							<li><a href="generic.html">Generic</a></li>
-							<li><a href="elements.html">Elements</a></li>
-						</ul>
-						<ul class="actions stacked">
-							<li><a href="#" class="button primary fit">Get Started</a></li>
-							<li><a href="#" class="button fit">Log In</a></li>
-							-->
-						</ul>
-					</nav>
+      <article class="module-feature">
+        <div class="feature-content">
+          <p class="eyebrow feature-label">Module 4 <span aria-hidden="true">·</span> Latest module</p>
+          <h3>Introduction to Multi-Agent Systems</h3>
+          <p>Run a world of independent agents, see how agents exchange messages, or build a parse tree and check your answer.</p>
+          <div class="link-group">
+            <a class="cta" href="module4.html">Explore the module <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="labs/parse-tree/parse_tree_trainer.html">Try the Parse Tree Trainer <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
 
-				<!-- Banner -->
-					<section id="banner" class="major">
-						<div class="inner">
-							<header class="major">
-								<h1>PG Cert Artificial Intelligence ePortfolio - Rose Barfield</h1>
-							</header>
-							<div class="content">
-								<p>This site documents my work for the PG Cert Artificial Intelligence course at the University of Essex Online.</p>
-								<ul class="actions">
-									<li><a href="#one" class="button next scrolly">Get Started</a></li>
-								</ul>
-							</div>
-						</div>
-					</section>
+        <figure class="tree-preview">
+          <figcaption class="preview-caption">
+            <span>Parse Tree Trainer</span>
+            <span>Example tree</span>
+          </figcaption>
+          <div class="preview-diagram" role="img" aria-label="Agents share messages. The sentence splits into the subject noun phrase ‘Agents’ and the verb phrase ‘share messages’. The verb phrase contains the verb ‘share’ and the object noun phrase ‘messages’.">
+            <ul class="preview-tree" aria-hidden="true">
+              <li><span class="tree-node tree-root">S</span>
+                <ul>
+                  <li><span class="tree-node tree-phrase">NP</span>
+                    <ul>
+                      <li><span class="tree-node">N</span>
+                        <ul>
+                          <li><span class="tree-node tree-word">Agents</span></li>
+                        </ul>
+                      </li>
+                    </ul>
+                  </li>
+                  <li><span class="tree-node tree-phrase">VP</span>
+                    <ul>
+                      <li><span class="tree-node">V</span>
+                        <ul>
+                          <li><span class="tree-node tree-word">share</span></li>
+                        </ul>
+                      </li>
+                      <li><span class="tree-node">NP</span>
+                        <ul>
+                          <li><span class="tree-node">N</span>
+                            <ul>
+                              <li><span class="tree-node tree-word">messages</span></li>
+                            </ul>
+                          </li>
+                        </ul>
+                      </li>
+                    </ul>
+                  </li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+          <p class="preview-sentence"><span>Sentence</span> Agents share messages</p>
+        </figure>
+      </article>
+      <ol class="archive-list" reversed start="3">
+        <li>
+          <a class="archive-link" href="module3.html">
+            <span class="eyebrow">Module 3</span>
+            <span class="archive-copy"><strong>Numerical Analysis</strong><span>Coursework, statistical analysis and modelling in R.</span></span>
+            <span class="archive-arrow" aria-hidden="true">↗</span>
+          </a>
+        </li>
+        <li>
+          <a class="archive-link" href="module2.html">
+            <span class="eyebrow">Module 2</span>
+            <span class="archive-copy"><strong>Understanding Artificial Intelligence</strong><span>AI projects, practice scripts and seminar notes.</span></span>
+            <span class="archive-arrow" aria-hidden="true">↗</span>
+          </a>
+        </li>
+        <li>
+          <a class="archive-link" href="module1.html">
+            <span class="eyebrow">Module 1</span>
+            <span class="archive-copy"><strong>Launch Into Computing</strong><span>Computing coursework, algorithm analysis and practice scripts.</span></span>
+            <span class="archive-arrow" aria-hidden="true">↗</span>
+          </a>
+        </li>
+      </ol>
+    </section>
+  </main>
 
-				<!-- Main -->
-					<div id="main">
-
-						<!-- One -->
-							<section id="one" class="tiles">
-								<article>
-									<span class="image">
-										<img src="images/pic01.jpg" alt="" />
-									</span>
-									<header class="major">
-										<h3><a href="module1.html" class="link">Module 1 -Launch Into Computing</a></h3>
-										<p>Notes and practice scripts from Module 1 - Launch Into Computing</p>
-									</header>
-								</article>
-								<article>
-									<span class="image">
-										<img src="images/pic02.jpg" alt="" />
-									</span>
-									<header class="major">
-										<h3><a href="module2.html" class="link">Module 2 - Understanding Artificial Intelligence</a></h3>
-										<p>Notes and practice scripts from Module 2 - Understanding Artificial Intelligence</p>
-									</header>
-								</article>
-								<article>
-									<span class="image">
-										<img src="images/pic03.jpg" alt="" />
-									</span>
-									<header class="major">
-										<h3><a href="module3.html" class="link">Module 3 - Numerical Analysis</a></h3>
-										<p>Coursework, statistical analysis and modelling from Module 3 - Numerical Analysis</p>
-									</header>
-								</article>
-								<!-- Not needed for now
-								<article>
-									<span class="image">
-										<img src="images/pic03.jpg" alt="" />
-									</span>
-									<header class="major">
-										<h3><a href="landing.html" class="link">Magna</a></h3>
-										<p>Lorem etiam nullam</p>
-									</header>
-								</article>
-								<article>
-									<span class="image">
-										<img src="images/pic04.jpg" alt="" />
-									</span>
-									<header class="major">
-										<h3><a href="landing.html" class="link">Ipsum</a></h3>
-										<p>Nisl sed aliquam</p>
-									</header>
-								</article>
-								<article>
-									<span class="image">
-										<img src="images/pic05.jpg" alt="" />
-									</span>
-									<header class="major">
-										<h3><a href="landing.html" class="link">Consequat</a></h3>
-										<p>Ipsum dolor sit amet</p>
-									</header>
-								</article>
-								<article>
-									<span class="image">
-										<img src="images/pic06.jpg" alt="" />
-									</span>
-									<header class="major">
-										<h3><a href="landing.html" class="link">Etiam</a></h3>
-										<p>Feugiat amet tempus</p>
-									</header>
-								</article>
-								-->
-							</section>
-
-						<!-- Two 
-							<section id="two">
-								<div class="inner">
-									<header class="major">
-										<h2>Massa libero</h2>
-									</header>
-									<p>Nullam et orci eu lorem consequat tincidunt vivamus et sagittis libero. Mauris aliquet magna magna sed nunc rhoncus pharetra. Pellentesque condimentum sem. In efficitur ligula tate urna. Maecenas laoreet massa vel lacinia pellentesque lorem ipsum dolor. Nullam et orci eu lorem consequat tincidunt. Vivamus et sagittis libero. Mauris aliquet magna magna sed nunc rhoncus amet pharetra et feugiat tempus.</p>
-									<ul class="actions">
-										<li><a href="landing.html" class="button next">Get Started</a></li>
-									</ul>
-								</div>
-							</section>
-						-->
-					</div>
-
-				<!-- Contact -->
-					<section id="contact">
-						<div class="inner">
-							<section>
-								<form method="post" action="#">
-									<div class="fields">
-										<div class="field half">
-											<label for="name">Name</label>
-											<input type="text" name="name" id="name" />
-										</div>
-										<div class="field half">
-											<label for="email">Email</label>
-											<input type="text" name="email" id="email" />
-										</div>
-										<div class="field">
-											<label for="message">Message</label>
-											<textarea name="message" id="message" rows="6"></textarea>
-										</div>
-									</div>
-									<ul class="actions">
-										<li><input type="submit" value="Send Message" class="primary" /></li>
-										<li><input type="reset" value="Clear" /></li>
-									</ul>
-								</form>
-							</section>
-							<section class="split">
-								<section>
-									<div class="contact-method">
-										<span class="icon solid alt fa-envelope"></span>
-										<h3>Email</h3>
-										<a href="#">thefelttipfaerie@gmail.com</a>
-									</div>
-								</section>
-								<!-- don't need this at the moment
-								<section>
-									<div class="contact-method">
-										<span class="icon solid alt fa-phone"></span>
-										<h3>Phone</h3>
-										<span>(000) 000-0000 x12387</span>
-									</div>
-								</section>
-								<section>
-									<div class="contact-method">
-										<span class="icon solid alt fa-home"></span>
-										<h3>Address</h3>
-										<span>1234 Somewhere Road #5432<br />
-										Nashville, TN 00000<br />
-										United States of America</span>
-									</div>
-									-->
-								</section>
-							</section>
-						</div>
-					</section>
-
-				<!-- Footer -->
-					<footer id="footer">
-						<div class="inner">
-							<ul class="icons">
-								<li><a href="https://github.com/felttipfaerie" class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
-								<li><a href=https://www.linkedin.com/in/felttipfaerie/" class="icon brands alt fa-linkedin-in"><span class="label">LinkedIn</span></a></li>
-								<li><a href="https://www.youtube.com/@felttipfaerie" class="icon brands alt fa-youtube"><span class="label">YouTube</span></a></li>
-								<li><a href="https://www.instagram.com/ftf_cad/" class="icon brands alt fa-instagram"><span class="label">Instagram</span></a></li>
-							</ul>
-							<ul class="copyright">
-								<li>&copy; Untitled</li><li>Design: <a href="https://html5up.net">HTML5 UP</a></li>
-							</ul>
-						</div>
-					</footer>
-
-			</div>
-
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.scrolly.min.js"></script>
-			<script src="assets/js/jquery.scrollex.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
-
-	</body>
-
+  <footer class="site-shell site-footer">
+    <p>© Rose Barfield</p>
+    <ul class="footer-links">
+      <li><a href="mailto:thefelttipfaerie@gmail.com">Email</a></li>
+      <li><a href="https://github.com/felttipfaerie">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/felttipfaerie/">LinkedIn</a></li>
+      <li><a href="https://www.youtube.com/@felttipfaerie">YouTube</a></li>
+      <li><a href="https://www.instagram.com/ftf_cad/">Instagram</a></li>
+    </ul>
+  </footer>
+</body>
 </html>
-
-

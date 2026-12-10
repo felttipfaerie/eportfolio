@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rose's Parse Tree Learning Tool</title>
+<meta name="description" content="Natural language processing (NLP) helps computers work with human language. Practice English constituency parsing by grouping words into phrases and comparing your syntax tree with a reference.">
+<link rel="canonical" href="https://felttipfaerie.github.io/Introduction-to-MultiAgent-Systems/labels.html">
+<link rel="stylesheet" href="parse-tree.css?v=8">
+</head>
+<body>
+<main>
+  <nav class="site-nav" aria-label="Rose's Parse Tree Learning Tool">
+    <a href="../../module4.html#labs">← Interactive labs</a>
+    <a href="parse_tree_trainer.html">Trainer</a>
+    <a href="labels.html" aria-current="page">Label guide</a>
+    <a href="how-it-works.html">How it works</a>
+  </nav>
+  <header class="trainer-intro">
+    <h1>Rose's Parse Tree Learning Tool</h1>
+    <p><a href="https://en.wikipedia.org/wiki/Natural_language_processing">Natural language processing (NLP)</a> helps computers work with human language. Practice <a href="https://stanfordnlp.github.io/CoreNLP/parse.html">English constituency parsing</a> by grouping words into phrases and comparing your syntax tree with a reference.</p>
+  </header>
+  <section class="page-intro" aria-labelledby="guide-title">
+    <h2 id="guide-title">Parse tree label guide</h2>
+    <p>Use this reference when labeling an English constituency tree in the NLP trainer. Phrase labels describe groups of tokens. Word labels describe the roles of individual tokens. Bold text identifies the part of each example that gets the label.</p>
+    <p>Look up <a href="#phrase-labels">phrase and clause labels</a> or <a href="#word-labels">word and punctuation labels</a>. Wikipedia explains <a href="https://en.wikipedia.org/wiki/Constituent_(linguistics)">how linguists identify constituents</a>.</p>
+  </section>
+
+  <section class="guide card" aria-labelledby="phrase-labels">
+    <h3 id="phrase-labels">Phrase and clause labels</h3>
+    <table class="label-table" aria-labelledby="phrase-labels">
+      <thead><tr><th scope="col">Label</th><th scope="col">What it means</th><th scope="col">Example</th></tr></thead>
+      <tbody>
+        <tr><th scope="row"><code>S</code></th><td>A clause. A simple statement usually has a subject and a predicate.</td><td><strong>The cat slept.</strong></td></tr>
+        <tr><th scope="row"><code>SQ</code></th><td>A direct question or the main clause within a question.</td><td><strong>Did the cat sleep?</strong></td></tr>
+        <tr><th scope="row"><code>SBAR</code></th><td>A subordinate clause, such as a relative clause that modifies a noun.</td><td>The cat <strong>that slept all day</strong> woke up.</td></tr>
+        <tr><th scope="row"><code>FRAG</code></th><td>A standalone fragment, such as a noun phrase used as a title or a short answer.</td><td><strong>The boy who lived.</strong></td></tr>
+        <tr><th scope="row"><code>NP</code></th><td>Noun phrase. A noun or pronoun can head a group with modifiers.</td><td><strong>The red bicycle</strong> rolled downhill.</td></tr>
+        <tr><th scope="row"><code>VP</code></th><td>Verb phrase. A verb and its dependents, such as an object, complement, or modifier.</td><td>Rina <strong>rode her bike to school</strong>.</td></tr>
+        <tr><th scope="row"><code>PP</code></th><td>Prepositional phrase. It typically contains a preposition and its complement.</td><td>The cat slept <strong>under the table</strong>.</td></tr>
+        <tr><th scope="row"><code>ADJP</code></th><td>Adjective phrase. An adjective with any modifiers or complements.</td><td>Rina was <strong>very tired</strong>.</td></tr>
+        <tr><th scope="row"><code>ADVP</code></th><td>Adverb phrase. An adverb with any modifiers.</td><td>She rode <strong>quite slowly</strong>.</td></tr>
+        <tr><th scope="row"><code>QP</code></th><td>Quantifier phrase. It expresses an amount, number, or range.</td><td><strong>More than three</strong> birds landed.</td></tr>
+        <tr><th scope="row"><code>PRT</code></th><td>Particle phrase. It groups a verb particle with any modifier.</td><td>He gave <strong>up</strong>.</td></tr>
+        <tr><th scope="row"><code>PRN</code></th><td>Parenthetical. A comment or aside inserted into another phrase or clause.</td><td>The train (<strong>as you know</strong>) is late.</td></tr>
+        <tr><th scope="row"><code>CONJP</code></th><td>Conjunction phrase. A group of words that functions as a conjunction.</td><td>I invited Mia <strong>as well as</strong> Sam.</td></tr>
+        <tr><th scope="row"><code>UCP</code></th><td>Coordination of different phrase types that serve the same role.</td><td>She worked <strong>quickly and with care</strong>, joining an adverb phrase and a prepositional phrase.</td></tr>
+        <tr><th scope="row"><code>X</code></th><td>Unclassified constituent. The parser could not assign a more specific label to the group.</td><td>An unclear span in a transcript, such as <strong>uh … the …</strong>.</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="guide card" aria-labelledby="word-labels">
+    <h3 id="word-labels">Word and punctuation labels</h3>
+    <table class="label-table" aria-labelledby="word-labels">
+      <thead><tr><th scope="col">Label</th><th scope="col">What it means</th><th scope="col">Example</th></tr></thead>
+      <tbody>
+        <tr><th scope="row"><code>N</code></th><td>Noun. It can name a thing, person, place, or idea.</td><td>The <strong>cat</strong> slept.</td></tr>
+        <tr><th scope="row"><code>PROPN</code></th><td>Proper noun. The name of a specific person, place, or organisation.</td><td><strong>Rina</strong> called.</td></tr>
+        <tr><th scope="row"><code>PRON</code></th><td>Pronoun. It can stand in for a noun phrase.</td><td><strong>She</strong> called.</td></tr>
+        <tr><th scope="row"><code>DET</code></th><td>Determiner. It can identify or quantify the noun it introduces.</td><td><strong>Those</strong> birds flew away.</td></tr>
+        <tr><th scope="row"><code>V</code></th><td>Verb. The main verb can express an action, event, or state.</td><td>The bird <strong>flew</strong>.</td></tr>
+        <tr><th scope="row"><code>AUX</code></th><td>Auxiliary verb. A helping verb that can express possibility, tense, or aspect.</td><td>The bird <strong>can</strong> fly.</td></tr>
+        <tr><th scope="row"><code>ADJ</code></th><td>Adjective. It describes a noun or gives a property of the subject.</td><td>The <strong>red</strong> bicycle rolled downhill.</td></tr>
+        <tr><th scope="row"><code>ADV</code></th><td>Adverb. It can modify a verb, adjective, another adverb, or a clause.</td><td>She rode <strong>slowly</strong>.</td></tr>
+        <tr><th scope="row"><code>P</code></th><td>Preposition. It can express a relation such as place, time, or direction.</td><td>He walked <strong>up</strong> the hill.</td></tr>
+        <tr><th scope="row"><code>CONJ</code></th><td>Coordinating conjunction. It can join words, phrases, or clauses.</td><td>Mia <strong>and</strong> Sam waited.</td></tr>
+        <tr><th scope="row"><code>SUB</code></th><td>Subordinator. It introduces a subordinate clause.</td><td>We left <strong>because</strong> it was late.</td></tr>
+        <tr><th scope="row"><code>WH</code></th><td>Question or exclamation word. It can appear in direct and embedded questions.</td><td><strong>Who</strong> called?</td></tr>
+        <tr><th scope="row"><code>REL</code></th><td>Relative word. It introduces a relative clause that describes a noun.</td><td>The boy <strong>who</strong> lived.</td></tr>
+        <tr><th scope="row"><code>NUM</code></th><td>Number. A numeral or number word.</td><td><strong>Three</strong> birds landed.</td></tr>
+        <tr><th scope="row"><code>POSS</code></th><td>Possessive marker or a token carrying that marker.</td><td><strong>Rina’s</strong> bicycle.</td></tr>
+        <tr><th scope="row"><code>CONTR</code></th><td>Contraction combining a subject pronoun and an auxiliary.</td><td><strong>She’s</strong> reading.</td></tr>
+        <tr><th scope="row"><code>INTJ</code></th><td>Interjection. A brief call, greeting, or reaction.</td><td><strong>Wow</strong>, that was close!</td></tr>
+        <tr><th scope="row"><code>PART</code></th><td>Particle. In a phrasal verb it combines with the verb to express a meaning.</td><td>She looked <strong>up</strong> a word.</td></tr>
+        <tr><th scope="row"><code>PUNCT</code></th><td>Punctuation. Marks such as periods, commas, and question marks.</td><td>Did the cat sleep<strong>?</strong></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <footer class="small"><p>Use these labels when you <a href="parse_tree_trainer.html">build a parse tree in the trainer</a>.</p></footer>
+</main>
+</body>
+</html>

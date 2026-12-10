@@ -1,0 +1,15 @@
+a.lab-return {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-bottom: .35rem;
+  color: inherit;
+  font-size: .85rem;
+  font-weight: 650;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+a.lab-return:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
