@@ -1,0 +1,83 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap");
+
+:root {
+  color-scheme: light;
+  --ink: #111;
+  --muted: #4e4e4e;
+  --canvas: #fbfbfb;
+  --paper: #fff;
+  --line: #d3d3d3;
+  --charcoal: #292929;
+  --pink: #f85cc4;
+  --cyan: #45ccfb;
+  --yellow: #ffff57;
+  --link: #186448;
+  --tile: #edf9fe;
+  --type: Montserrat, system-ui, sans-serif;
+  --measure: 72rem;
+  --gutter: clamp(16px, 5vw, 72px);
+  --radius: 10px;
+}
+
+.site-shell {
+  width: min(var(--measure), calc(100% - var(--gutter) - var(--gutter)));
+  margin-inline: auto;
+}
+
+.skip-link {
+  position: absolute;
+  z-index: 1;
+  top: 8px;
+  inset-inline-start: var(--gutter);
+  padding: .5rem .85rem;
+  background: var(--yellow);
+  transform: translateY(calc(-100% - 12px));
+}
+
+.skip-link:focus { transform: none; }
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: clamp(12px, 2.2vw, 28px);
+  border: 1px solid var(--ink);
+  border-radius: var(--radius);
+  background: var(--ink);
+  overflow: hidden;
+}
+
+.site-nav a[href] {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: .56rem clamp(.8rem, 2vw, 1.4rem);
+  border-left: 1px solid #525252;
+  color: white;
+  font-size: .85rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.site-nav .site-brand[href] {
+  flex: 1 1 auto;
+  justify-content: flex-start;
+  border-left: 0;
+  letter-spacing: -.015em;
+  font-weight: 700;
+}
+
+.site-nav a[href]:not(.site-brand)[aria-current], .site-nav a[href]:hover, .site-nav a[href]:active {
+  background: var(--pink);
+  color: var(--ink) !important;
+}
+
+.site-nav a[href]:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -5px;
+}
+
+@media (max-width: 530px) {
+  .site-nav .site-brand[href] { padding-inline: .65rem; }
+  .site-nav a[href] { padding-inline: .55rem; font-size: .77rem; }
+}

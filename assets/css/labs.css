@@ -1,0 +1,134 @@
+@import url("theme.css");
+
+.lab-page {
+  --lab-border: 1px solid var(--line);
+  --dot-grid: radial-gradient(#bdcbd3 1px, transparent 1px);
+  --error: #9a332f;
+  margin: 0;
+  background: var(--canvas);
+  color: var(--ink);
+  font: 400 1rem/1.6 var(--type);
+}
+
+.lab-page *, .lab-page *::before, .lab-page *::after { box-sizing: border-box; }
+.lab-page a { color: var(--link); text-underline-offset: .2em; }
+.lab-page :focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.lab-page .site-nav a[href]:focus-visible { outline-offset: -5px; }
+
+.lab-intro { padding-block: clamp(1.75rem, 3.8vw, 3.25rem) clamp(1.35rem, 3vw, 2.3rem); }
+
+.lab-intro h1 {
+  margin: 0;
+  font-size: clamp(2.15rem, 5vw, 4.1rem);
+  line-height: 1.07;
+  letter-spacing: -.055em;
+}
+
+.lab-intro p {
+  margin: .55rem 0 0;
+  max-width: 76ch;
+  color: var(--muted);
+}
+
+.lab-intro p.reference { font-size: .79rem; }
+.lab-intro .eyebrow {
+  margin: 0 0 .45rem;
+  font: 700 .73rem/1.35 var(--type);
+  letter-spacing: .085em;
+  text-transform: uppercase;
+}
+
+.lab-workspace { margin-bottom: clamp(2rem, 6vw, 4.5rem); }
+
+.lab-page :where(button, input, select) { color: inherit; font: inherit; }
+
+.lab-page button {
+  min-height: 40px;
+  max-width: 100%;
+  padding: .5rem .85rem;
+  border: 1px solid var(--charcoal);
+  border-radius: 99px;
+  background: var(--charcoal);
+  color: var(--canvas);
+  font-size: .82rem;
+  line-height: 1.3;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.lab-page button.primary { background: var(--pink); color: var(--ink); }
+.lab-page button:hover:not(:disabled) { background: var(--cyan); color: var(--ink); }
+.lab-page button.primary:hover:not(:disabled) { background: var(--yellow); }
+.lab-page button:disabled { opacity: .44; cursor: default; }
+.lab-page button:focus-visible { outline-color: var(--ink); }
+
+.lab-page :where(input:not([type="checkbox"], [type="range"]), select) {
+  min-width: 0;
+  min-height: 38px;
+  padding: .45rem .55rem;
+  border: 1px solid #727272;
+  border-radius: 5px;
+  background-color: var(--paper);
+  font-size: .88rem;
+}
+
+.lab-page input:is([type="range"], [type="checkbox"]) { accent-color: var(--link); }
+
+.lab-page :where(.panel, .stage, .agent, .board) { border-radius: var(--radius); }
+.lab-page .panel-head, .lab-page .stage { border-top: 4px solid var(--cyan); }
+.lab-page .panel-head { background: var(--canvas); }
+.lab-page .code { border: 1px solid var(--line); }
+.lab-page :where(.error, #error, #failure) { color: var(--error); }
+
+.tileworld :where(aside, .board) { border-top: 4px solid var(--cyan); }
+.tileworld :where(.fields input, select) { width: 100%; }
+.tileworld .board canvas { border: 1px solid var(--line); border-radius: 4px; }
+.tileworld .legend .filled { color: var(--link); }
+.tileworld #failure { font-weight: 650; }
+
+.stock-exchange select { padding-right: 2rem; }
+.stock-exchange .remove {
+  display: grid;
+  place-items: center;
+  inline-size: 38px;
+  min-height: 38px;
+  padding: 0;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  color: var(--ink);
+  font-size: 1.15rem;
+}
+.stock-exchange .bubble { border-color: #b7c0c5; }
+.stock-exchange .bubble::after { border-color: #b7c0c5; }
+
+.broadcast .canvas {
+  min-width: 0;
+  padding: clamp(.85rem, 2.1vw, 1.65rem);
+  border: var(--lab-border);
+  border-radius: var(--radius);
+}
+
+.broadcast .agent-controls { background: var(--accent, var(--tile)); }
+.broadcast .broadcaster { --accent: var(--cyan); }
+.broadcast input[type="checkbox"] { flex: 0 0 19px; }
+.broadcast .warehouse, .broadcast .warehouse input, .broadcast .sidebar select { width: 100%; }
+.broadcast .sidebar { align-self: start; }
+
+@media (max-width: 740px) {
+  .broadcast .lab-workspace { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 640px) {
+  .stock-exchange .table-wrap { padding-inline: .55rem; }
+  .stock-exchange .table-wrap table { table-layout: fixed; }
+  .stock-exchange .table-wrap :is(td, th) { padding-inline: .2rem; }
+  .stock-exchange .table-wrap th:first-child { width: 22%; }
+  .stock-exchange .table-wrap th:last-child { width: 45px; }
+  .stock-exchange .table-wrap th { overflow-wrap: anywhere; }
+  .stock-exchange .table-wrap td:first-child { white-space: normal; overflow-wrap: anywhere; }
+  .stock-exchange .table-wrap input { width: 100%; padding-inline: .3rem; }
+}
+
+@media (pointer: coarse) {
+  .lab-page button { min-height: 44px; }
+}
