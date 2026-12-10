@@ -348,6 +348,18 @@
 .syntax-labels { color: var(--muted); font-size: .66rem; font-weight: 650; }
 
 .portfolio .module-source { margin-top: 1.15rem; }
+.related-lab {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 1.1rem 1.5rem;
+  margin-top: 1.25rem;
+  scroll-margin-block: 1.25rem;
+}
+
+.related-lab .lab-prompt { margin-bottom: 0; }
+.related-lab > .link-group { margin: 0; }
+
 .portfolio .site-footer {
   display: flex;
   flex-wrap: wrap;
@@ -457,7 +469,7 @@
 }
 
 @media (max-width: 700px) {
-  .module-feature, .lab-feature, .portfolio-archive .spotlights > section { grid-template-columns: minmax(0, 1fr); }
+  .module-feature, .lab-feature, .related-lab, .portfolio-archive .spotlights > section { grid-template-columns: minmax(0, 1fr); }
   .tree-preview { min-height: auto; border-top: 1px solid var(--line); border-left: 0; }
   .portfolio-archive .spotlights > section > .image { border-right: 0; border-bottom: 1px solid var(--line); }
 }
