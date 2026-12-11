@@ -3,9 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Try browser-based tools from Rose Barfield’s Multi-Agent Systems and Numerical Analysis modules.">
+  <meta name="description" content="Explore Rose Barfield’s coursework and practical experiments in Introduction to Multi-Agent Systems.">
   <title>Introduction to Multi-Agent Systems | Rose Barfield</title>
-  <link rel="stylesheet" href="assets/css/portfolio.css?v=3">
+  <link rel="stylesheet" href="assets/css/portfolio.css?v=4">
+  <script>
+    if (location.hash === "#numerical-analysis-lab") {
+      location.replace("labs.html#numerical-analysis-lab");
+    }
+  </script>
 </head>
 <body class="portfolio">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -13,7 +18,7 @@
     <nav class="site-nav" aria-label="Portfolio">
       <a class="site-brand" href="index.html">Rose Barfield</a>
       <a href="index.html#one">Modules</a>
-      <a href="#labs" aria-current="location">Interactive labs</a>
+      <a href="labs.html">Interactive labs</a>
     </nav>
   </header>
 
@@ -24,8 +29,8 @@
       <p class="intro-description">Four browser-based experiments from my coursework on agent behaviour, message exchange and natural language parsing.</p>
     </header>
 
-    <section id="labs" aria-labelledby="labs-title">
-      <h2 class="section-title" id="labs-title">Interactive labs</h2>
+    <section id="labs" aria-labelledby="experiments-title">
+      <h2 class="section-title" id="experiments-title">Coursework experiments</h2>
       <div class="lab-grid">
         <article class="lab-card lab-feature" id="parse-tree">
           <div class="lab-content">
@@ -39,10 +44,48 @@
               <a class="text-link" href="labs/parse-tree/how-it-works.html">How it works</a>
             </div>
           </div>
-          <div class="lab-feature-visual" aria-hidden="true">
-            <p class="syntax-example"><span class="syntax-token syntax-subject">Agents</span> <span class="syntax-token syntax-verb">share</span> <span class="syntax-token syntax-object">messages</span></p>
-            <div class="syntax-labels"><span>noun phrase</span><span>verb</span><span>noun phrase</span></div>
-          </div>
+          <figure class="tree-preview">
+            <figcaption class="preview-caption">
+              <span>Parse Tree Trainer</span>
+              <span>Example tree</span>
+            </figcaption>
+            <div class="preview-diagram" role="img" aria-label="Agents share messages. The sentence splits into the subject noun phrase ‘Agents’ and the verb phrase ‘share messages’. The verb phrase contains the verb ‘share’ and the object noun phrase ‘messages’.">
+              <ul class="preview-tree" aria-hidden="true">
+                <li><span class="tree-node tree-root">S</span>
+                  <ul>
+                    <li><span class="tree-node tree-phrase">NP</span>
+                      <ul>
+                        <li><span class="tree-node">N</span>
+                          <ul>
+                            <li><span class="tree-node tree-word">Agents</span></li>
+                          </ul>
+                        </li>
+                      </ul>
+                    </li>
+                    <li><span class="tree-node tree-phrase">VP</span>
+                      <ul>
+                        <li><span class="tree-node">V</span>
+                          <ul>
+                            <li><span class="tree-node tree-word">share</span></li>
+                          </ul>
+                        </li>
+                        <li><span class="tree-node">NP</span>
+                          <ul>
+                            <li><span class="tree-node">N</span>
+                              <ul>
+                                <li><span class="tree-node tree-word">messages</span></li>
+                              </ul>
+                            </li>
+                          </ul>
+                        </li>
+                      </ul>
+                    </li>
+                  </ul>
+                </li>
+              </ul>
+            </div>
+            <p class="preview-sentence"><span>Sentence</span> Agents share messages</p>
+          </figure>
         </article>
 
         <article class="lab-card lab-world" id="tileworld">
@@ -70,18 +113,6 @@
         </article>
       </div>
       <p class="module-source"><a class="text-link" href="https://github.com/felttipfaerie/Introduction-to-MultiAgent-Systems">View the module’s source and coursework on GitHub <span aria-hidden="true">↗</span></a></p>
-
-      <article class="lab-card related-lab" id="numerical-analysis-lab">
-        <div class="lab-content">
-          <p class="eyebrow">Module 3 · Numerical Analysis</p>
-          <h3>Numerical Analysis Practice</h3>
-          <p>Generate practice questions on statistics, probability, hypothesis testing, confidence intervals, matrices and boxplots.</p>
-          <p class="lab-prompt"><strong>Try it</strong> Pick one topic and check your answer before opening the answer key.</p>
-        </div>
-        <div class="link-group">
-          <a class="cta cta-secondary" href="labs/numerical-analysis/index.html">Start practising <span aria-hidden="true">↗</span></a>
-        </div>
-      </article>
     </section>
   </main>
 
