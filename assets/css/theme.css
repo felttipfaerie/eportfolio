@@ -5,18 +5,21 @@
   --ink: #111;
   --muted: #4e4e4e;
   --canvas: #fbfbfb;
+  --surface: #f2f2f2;
   --paper: #fff;
   --line: #d3d3d3;
+  --rule: #727272;
   --charcoal: #292929;
   --pink: #f85cc4;
-  --cyan: #45ccfb;
+  --blue: #45ccfb;
+  --focus: #004c72;
   --yellow: #ffff57;
-  --link: #186448;
-  --tile: #edf9fe;
+  --green: #186448;
   --type: Montserrat, system-ui, sans-serif;
   --measure: 72rem;
   --gutter: clamp(16px, 5vw, 72px);
-  --radius: 10px;
+  --pill-radius: 999px;
+  --token-radius: 4px;
 }
 
 .site-shell {
@@ -41,7 +44,6 @@
   flex-wrap: wrap;
   margin-top: clamp(12px, 2.2vw, 28px);
   border: 1px solid var(--ink);
-  border-radius: var(--radius);
   background: var(--ink);
   overflow: hidden;
 }
@@ -73,8 +75,12 @@
 }
 
 .site-nav a[href]:focus-visible {
-  outline: 2px solid currentColor;
+  outline: 2px solid var(--blue);
   outline-offset: -5px;
+}
+
+.site-nav a[href]:is(:hover, :active, [aria-current]:not(.site-brand)):focus-visible {
+  outline-color: var(--focus);
 }
 
 @media (max-width: 530px) {

@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Practise numerical analysis with randomised questions, answer checking, and worked answer keys.">
   <title>Numerical Analysis Practice | Rose Barfield</title>
-  <link rel="stylesheet" href="../../assets/css/labs.css">
+  <link rel="stylesheet" href="../../assets/css/labs.css?v=2">
   <style>
     .practice-intro {
       display: flex;
@@ -27,8 +27,7 @@
       gap: 1.25rem;
       padding: clamp(1rem, 3vw, 1.8rem);
       border: var(--lab-border);
-      border-top: 4px solid var(--cyan);
-      border-radius: var(--radius);
+      border-top: 4px solid var(--blue);
       background: var(--paper);
     }
 
@@ -54,13 +53,12 @@
       gap: .25rem .55rem;
       padding: .8rem;
       border: var(--lab-border);
-      border-radius: 6px;
       cursor: pointer;
     }
 
     .topic-option:has(input:checked), .choice-option:has(input:checked) {
-      border-color: var(--link);
-      background: var(--tile);
+      border-color: var(--blue);
+      background: var(--surface);
     }
 
     .topic-option input, .choice-option input {
@@ -87,8 +85,7 @@
     .practice-app .practice-actions { justify-content: flex-end; }
 
     .lab-page button.secondary {
-      border-color: var(--line);
-      background: var(--paper);
+      background: var(--surface);
       color: var(--ink);
     }
 
@@ -102,8 +99,8 @@
     .chip {
       padding: .23rem .65rem;
       border: 1px solid var(--line);
-      border-radius: 99px;
-      background: var(--tile);
+      border-radius: var(--pill-radius);
+      background: var(--surface);
       color: var(--ink);
       font-size: .8rem;
       font-weight: 700;
@@ -116,21 +113,20 @@
       min-width: 0;
       padding: .85rem;
       border: var(--lab-border);
-      border-radius: 6px;
       overflow-wrap: anywhere;
     }
 
     .data-box {
-      background: var(--tile);
+      background: var(--surface);
       font: .9rem/1.5 ui-monospace, Consolas, monospace;
       white-space: pre-wrap;
     }
 
     .answer-box, .feedback.visible { display: grid; gap: .65rem; }
     .answer-row { display: grid; grid-template-columns: max-content minmax(0, 1fr); align-items: center; gap: .55rem .7rem; }
-    .feedback { background: #fffde0; }
-    .result.correct { border-color: #78a187; background: #e9f4e9; color: #215843; }
-    .result.incorrect { border-color: #cc8e84; background: #fff0ec; color: var(--error); }
+    .feedback { background: var(--surface); border-inline-start: 4px solid var(--yellow); }
+    .result.correct { border-inline-start: 4px solid var(--green); color: var(--green); }
+    .result.incorrect { border-inline-start: 4px solid var(--pink); }
 
     .practice-app .practice-source { margin-top: 1.15rem; font-size: .86rem; }
 
