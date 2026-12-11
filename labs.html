@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Interactive tools from Rose Barfield’s Artificial Intelligence ePortfolio.">
   <title>Interactive Labs | Rose Barfield</title>
-  <link rel="stylesheet" href="assets/css/portfolio.css?v=4">
+  <link rel="stylesheet" href="assets/css/portfolio.css?v=5">
 </head>
 <body class="portfolio">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -26,34 +26,64 @@
     <section class="lab-group" aria-labelledby="multi-agent-labs">
       <p class="eyebrow">Module 4</p>
       <h2 class="section-title" id="multi-agent-labs"><a href="module4.html">Introduction to Multi-Agent Systems</a></h2>
-      <div class="lab-catalog-grid">
-        <article class="lab-card lab-language" id="parse-tree">
-          <h3>Parse Tree Trainer</h3>
-          <p>Build a constituency tree, then check your labels and branches against a reference.</p>
-          <div class="link-group">
-            <a class="cta cta-secondary" href="labs/parse-tree/parse_tree_trainer.html">Open the trainer <span aria-hidden="true">↗</span></a>
+      <div class="lab-showcase-list">
+        <article class="lab-card lab-showcase lab-language" id="parse-tree">
+          <div class="lab-content">
+            <p class="eyebrow">Natural language processing</p>
+            <h3>Parse Tree Trainer</h3>
+            <p>Build a constituency tree, then check your labels and branches against a reference.</p>
+            <p class="lab-prompt"><strong>Try it</strong> Parse “I saw the dog with a telescope” and compare the different readings.</p>
+            <div class="link-group">
+              <a class="cta" href="labs/parse-tree/parse_tree_trainer.html">Open the trainer <span aria-hidden="true">↗</span></a>
+              <a class="text-link" href="labs/parse-tree/labels.html">Label guide</a>
+              <a class="text-link" href="labs/parse-tree/how-it-works.html">How it works</a>
+            </div>
           </div>
+          <figure class="lab-shot">
+            <img src="images/lab-previews/parse-tree-trainer.jpg" width="772" height="471" decoding="async" alt="The trainer’s branching reference tree for ‘I saw the dog with a telescope’, with three readings available.">
+          </figure>
         </article>
-        <article class="lab-card lab-world" id="tileworld">
-          <h3>Tileworld</h3>
-          <p>Change the grid and see how independent agents move tiles into holes.</p>
-          <div class="link-group">
-            <a class="cta cta-secondary" href="labs/tileworld/Tileworld.html">Run Tileworld <span aria-hidden="true">↗</span></a>
+        <article class="lab-card lab-showcase lab-world" id="tileworld">
+          <div class="lab-content">
+            <p class="eyebrow">Agent behaviour</p>
+            <h3>Tileworld</h3>
+            <p>Change the grid and see how independent agents move tiles into holes.</p>
+            <p class="lab-prompt"><strong>Try it</strong> Keep the same seed and change how many agents share the grid.</p>
+            <div class="link-group">
+              <a class="cta cta-secondary" href="labs/tileworld/Tileworld.html">Run Tileworld <span aria-hidden="true">↗</span></a>
+            </div>
           </div>
+          <figure class="lab-shot">
+            <img src="images/lab-previews/tileworld.jpg" width="764" height="549" loading="lazy" decoding="async" alt="Three Tileworld agents leave dotted trails across a grid showing four filled holes after 24 steps.">
+          </figure>
         </article>
-        <article class="lab-card" id="stock-exchange">
-          <h3>Alice &amp; Bob’s stock exchange</h3>
-          <p>Edit the warehouse inventory and watch Alice and Bob exchange KQML and KIF messages.</p>
-          <div class="link-group">
-            <a class="cta cta-secondary" href="labs/agent-messages/Alice-Bob-Interactive.html">Open exchange <span aria-hidden="true">↗</span></a>
+        <article class="lab-card lab-showcase" id="stock-exchange">
+          <div class="lab-content">
+            <p class="eyebrow">KQML and KIF</p>
+            <h3>Alice &amp; Bob’s stock exchange</h3>
+            <p>Edit the warehouse inventory and watch Alice and Bob exchange KQML and KIF messages.</p>
+            <p class="lab-prompt"><strong>Try it</strong> Have Alice ask for 12 TVs and see how Bob replies when the warehouse has eight.</p>
+            <div class="link-group">
+              <a class="cta cta-secondary" href="labs/agent-messages/Alice-Bob-Interactive.html">Open exchange <span aria-hidden="true">↗</span></a>
+            </div>
           </div>
+          <figure class="lab-shot">
+            <img src="images/lab-previews/stock-exchange.jpg" width="952" height="613" loading="lazy" decoding="async" alt="Alice sends an ask-if message for 12 TVs, and Bob replies that he has eight. Their messages are shown above the characters.">
+          </figure>
         </article>
-        <article class="lab-card" id="broadcast">
-          <h3>Bob’s broadcast</h3>
-          <p>Compare what three agents learn through broadcasts, subscriptions, and polling.</p>
-          <div class="link-group">
-            <a class="cta cta-secondary" href="labs/agent-messages/Bob-Three-Listeners.html">Open the broadcast <span aria-hidden="true">↗</span></a>
+        <article class="lab-card lab-showcase" id="broadcast">
+          <div class="lab-content">
+            <p class="eyebrow">KQML and KIF</p>
+            <h3>Bob’s broadcast</h3>
+            <p>Compare what three agents learn through broadcasts, subscriptions, and polling.</p>
+            <p class="lab-prompt"><strong>Try it</strong> Sell a TV50-B and see who hears the news before Diana checks in.</p>
+            <div class="link-group">
+              <a class="cta cta-secondary" href="labs/agent-messages/Bob-Three-Listeners.html">Open the broadcast <span aria-hidden="true">↗</span></a>
+            </div>
           </div>
+          <figure class="lab-shot">
+            <img src="images/lab-previews/bob-broadcast.jpg" width="788" height="845" loading="lazy" decoding="async" alt="Alice receives the inventory update immediately, while Charlie and Diana still show the older stock in highlighted rows.">
+          </figure>
         </article>
       </div>
     </section>
@@ -61,15 +91,18 @@
     <section class="lab-group" aria-labelledby="numerical-analysis-labs">
       <p class="eyebrow">Module 3</p>
       <h2 class="section-title" id="numerical-analysis-labs"><a href="module3.html">Numerical Analysis</a></h2>
-      <article class="lab-card lab-wide" id="numerical-analysis-lab">
+      <article class="lab-card lab-showcase" id="numerical-analysis-lab">
         <div class="lab-content">
           <h3>Numerical Analysis Practice</h3>
           <p>Generate practice questions on statistics, probability, hypothesis testing, confidence intervals, matrices, and boxplots.</p>
           <p class="lab-prompt"><strong>Try it</strong> Pick one topic and check your answer before opening the answer key.</p>
+          <div class="link-group">
+            <a class="cta cta-secondary" href="labs/numerical-analysis/index.html">Start practising <span aria-hidden="true">↗</span></a>
+          </div>
         </div>
-        <div class="link-group">
-          <a class="cta cta-secondary" href="labs/numerical-analysis/index.html">Start practising <span aria-hidden="true">↗</span></a>
-        </div>
+        <figure class="lab-shot">
+          <img src="images/lab-previews/numerical-analysis.jpg" width="772" height="610" loading="lazy" decoding="async" alt="A confidence-interval practice question with a correct standard-error answer and the answer key open.">
+        </figure>
       </article>
     </section>
   </main>
